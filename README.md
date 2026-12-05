@@ -15,16 +15,16 @@ Commit releases. Its tooling follows the
 
 ## Get started
 
-With Make, Bash, Git and uv available:
+With [just](https://just.systems) (`uv tool install rust-just`, `brew install just`, `winget install --id Casey.Just --exact` or `cargo install just`), Bash, Git and uv available:
 
 ```bash
 git clone https://github.com/AmineDjeghri/stremio-addon-python-template.git
 cd stremio-addon-python-template
-make install-dev
-make run
+just install-dev
+just run
 ```
 
-The addon listens on `http://127.0.0.1:7000` (`HOST` and `PORT` in `.env`). `make help` lists
+The addon listens on `http://127.0.0.1:7000` (`HOST` and `PORT` in `.env`). `just --list` lists
 all commands.
 
 | URL                                  | Returns                                 |
@@ -60,7 +60,7 @@ A quick tunnel gets a new URL at every start; use a named tunnel or your own dom
 ## Run in Docker
 
 ```bash
-make docker-prod   # builds the image and serves the addon on port 7000 (PORT=8000 to change)
+just docker-prod   # builds the image and serves the addon on port 7000 (`PORT=8000 just docker-prod` to change)
 ```
 
 ## Guides
@@ -74,6 +74,6 @@ make docker-prod   # builds the image and serves the addon on port 7000 (PORT=80
 | Publish or retry a release                       | [Release](docs/developer/5.release.md)                                                                                                       |
 | Start your own addon                             | [Use this template](https://github.com/AmineDjeghri/stremio-addon-python-template/generate) and [rename guide](docs/developer/6.template.md) |
 
-Use `make deploy-doc-local` to preview the documentation.
+Use `just deploy-doc-local` to preview the documentation.
 
 Created by [Amine Djeghri](https://github.com/AmineDjeghri).

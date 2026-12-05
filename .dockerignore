@@ -1,11 +1,9 @@
 # Allowlist: only what the image installs (secrets and local files stay out)
 *
-!Makefile
+!justfile
 !pyproject.toml
 !uv.lock
 !README.md
-!makefiles/
-!makefiles/**
 !src/
 !src/**
 **/__pycache__/
