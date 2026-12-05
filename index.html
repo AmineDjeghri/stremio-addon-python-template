@@ -681,14 +681,14 @@
   
   
     <li class="md-nav__item">
-      <a href="docs/developer/6.fork/" class="md-nav__link">
+      <a href="docs/developer/6.template/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Fork
+    6. Use this template
   
 
     
@@ -1053,13 +1053,13 @@ with uv, Pydantic settings, loguru, pytest, Ruff, Git hooks, generated API docs 
 Commit releases. Its tooling follows the
 <a href="https://github.com/AmineDjeghri/python-package-template">Python Package Template</a>.</p>
 <h2 id="get-started">Get started<a class="headerlink" href="#get-started" title="Permanent link">&para;</a></h2>
-<p>With Make, Bash, Git and uv available:</p>
+<p>With <a href="https://just.systems">just</a> (<code>uv tool install rust-just</code>, <code>brew install just</code>, <code>winget install --id Casey.Just --exact</code> or <code>cargo install just</code>), Bash, Git and uv available:</p>
 <div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/AmineDjeghri/stremio-addon-python-template.git
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="nb">cd</span><span class="w"> </span>stremio-addon-python-template
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>make<span class="w"> </span>install-dev
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>make<span class="w"> </span>run
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>just<span class="w"> </span>install-dev
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>just<span class="w"> </span>run
 </span></code></pre></div>
-<p>The addon listens on <code>http://127.0.0.1:7000</code> (<code>HOST</code> and <code>PORT</code> in <code>.env</code>). <code>make help</code> lists
+<p>The addon listens on <code>http://127.0.0.1:7000</code> (<code>HOST</code> and <code>PORT</code> in <code>.env</code>). <code>just --list</code> lists
 all commands.</p>
 <table>
 <thead>
@@ -1110,7 +1110,7 @@ all commands.</p>
 </ol>
 <p>A quick tunnel gets a new URL at every start; use a named tunnel or your own domain for a stable one.</p>
 <h2 id="run-in-docker">Run in Docker<a class="headerlink" href="#run-in-docker" title="Permanent link">&para;</a></h2>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>make<span class="w"> </span>docker-prod<span class="w">   </span><span class="c1"># builds the image and serves the addon on port 7000 (PORT=8000 to change)</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>just<span class="w"> </span>docker-prod<span class="w">   </span><span class="c1"># builds the image and serves the addon on port 7000 (`PORT=8000 just docker-prod` to change)</span>
 </span></code></pre></div>
 <h2 id="guides">Guides<a class="headerlink" href="#guides" title="Permanent link">&para;</a></h2>
 <table>
@@ -1143,11 +1143,11 @@ all commands.</p>
 </tr>
 <tr>
 <td>Start your own addon</td>
-<td><a href="docs/developer/6.fork/">Fork this template</a></td>
+<td><a href="https://github.com/AmineDjeghri/stremio-addon-python-template/generate">Use this template</a> and <a href="docs/developer/6.template/">rename guide</a></td>
 </tr>
 </tbody>
 </table>
-<p>Use <code>make deploy-doc-local</code> to preview the documentation.</p>
+<p>Use <code>just deploy-doc-local</code> to preview the documentation.</p>
 <p>Created by <a href="https://github.com/AmineDjeghri">Amine Djeghri</a>.</p>
 
 
